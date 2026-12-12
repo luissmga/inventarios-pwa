@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#1f5fa8">
+<title>Inventarios PWA</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header>
+  <h1>📦 Inventarios PWA</h1>
+  <button id="btn-instalar" hidden>Instalar app</button>
+  <span id="estado-conexion" class="badge">En línea</span>
+</header>
+<nav>
+  <button data-vista="panel" class="activo">Panel</button>
+  <button data-vista="inventario">Inventario</button>
+  <button data-vista="movimientos">Movimientos</button>
+</nav>
+<main>
+  <section id="vista-panel" class="vista activa">
+    <div class="tarjetas">
+      <div class="tarjeta"><span class="num" id="stat-productos">0</span><span>Productos</span></div>
+      <div class="tarjeta"><span class="num" id="stat-unidades">0</span><span>Unidades en stock</span></div>
+      <div class="tarjeta"><span class="num" id="stat-valor">$0</span><span>Valor del inventario</span></div>
+      <div class="tarjeta alerta"><span class="num" id="stat-bajo">0</span><span>Stock bajo</span></div>
+    </div>
+    <h2>Productos con stock bajo</h2>
+    <ul id="lista-bajo" class="lista"></ul>
+    <button id="btn-notificar">Activar notificaciones de stock bajo</button>
+  </section>
+  <section id="vista-inventario" class="vista">
+    <form id="form-producto">
+      <input id="p-nombre" placeholder="Nombre del producto" required>
+      <input id="p-categoria" placeholder="Categoría" required>
+      <input id="p-precio" type="number" min="0" step="0.01" placeholder="Precio" required>
+      <input id="p-stock" type="number" min="0" step="1" placeholder="Stock" required>
+      <button type="submit">Agregar producto</button>
+    </form>
+    <input id="buscar" type="search" placeholder="Buscar producto…">
+    <table>
+      <thead><tr><th>Producto</th><th>Categoría</th><th>Precio</th><th>Stock</th><th></th></tr></thead>
+      <tbody id="tabla-productos"></tbody>
+    </table>
+  </section>
+  <section id="vista-movimientos" class="vista">
+    <form id="form-movimiento">
+      <select id="m-producto" required></select>
+      <select id="m-tipo">
+        <option value="entrada">Entrada</option>
+        <option value="salida">Salida</option>
+      </select>
+      <input id="m-cantidad" type="number" min="1" step="1" placeholder="Cantidad" required>
+      <button type="submit">Registrar movimiento</button>
+    </form>
+    <p id="m-error" class="error" role="alert"></p>
+    <ul id="lista-movimientos" class="lista"></ul>
+  </section>
+</main>
+<footer>Inventarios PWA · Funciona sin conexión · Datos guardados en tu dispositivo</footer>
+<script src="js/app.js"></script>
+</body>
+</html>
