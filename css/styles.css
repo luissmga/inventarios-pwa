@@ -1,30 +1,30 @@
 * { box-sizing: border-box; }
-body { margin: 0; font-family: system-ui, Arial, sans-serif; background: #f4f6f9; color: #1c2733; }
-header { display: flex; align-items: center; gap: 12px; background: #1f5fa8; color: #fff; padding: 14px 20px; flex-wrap: wrap; }
+body { margin: 0; font-family: system-ui, Arial, sans-serif; background: #0d0d12; color: #f2ecfa; }
+header { display: flex; align-items: center; gap: 12px; background: #000; color: #d9b8ff; padding: 14px 20px; flex-wrap: wrap; border-bottom: 3px solid #9b59d0; }
 header h1 { margin: 0; font-size: 22px; flex: 1; }
-.badge { background: #2e9e5b; padding: 4px 12px; border-radius: 999px; font-size: 13px; }
+.badge { background: #9b59d0; color: #fff; padding: 4px 12px; border-radius: 999px; font-size: 13px; }
 .badge.offline { background: #c0392b; }
 nav { display: flex; gap: 8px; padding: 12px 20px 0; flex-wrap: wrap; }
-nav button { border: 1px solid #c9d4e2; background: #fff; padding: 10px 18px; border-radius: 999px; cursor: pointer; font-size: 15px; }
-nav button.activo { background: #1f5fa8; color: #fff; border-color: #1f5fa8; }
+nav button { border: 1px solid #9b59d0; background: #17171f; color: #d9b8ff; padding: 10px 18px; border-radius: 999px; cursor: pointer; font-size: 15px; }
+nav button.activo { background: #9b59d0; color: #fff; border-color: #9b59d0; }
 main { padding: 20px; max-width: 960px; margin: 0 auto; }
 .vista { display: none; }
 .vista.activa { display: block; }
 .tarjetas { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; margin-bottom: 22px; }
-.tarjeta { background: #fff; border-radius: 14px; padding: 18px; display: flex; flex-direction: column; gap: 4px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
-.tarjeta .num { font-size: 30px; font-weight: 700; color: #1f5fa8; }
-.tarjeta.alerta .num { color: #c0392b; }
+.tarjeta { background: #17171f; border: 1px solid #2c2138; border-radius: 14px; padding: 18px; display: flex; flex-direction: column; gap: 4px; box-shadow: 0 1px 4px rgba(0,0,0,.5); }
+.tarjeta .num { font-size: 30px; font-weight: 700; color: #c39bd3; }
+.tarjeta.alerta .num { color: #ff8a80; }
 form { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
-input, select { padding: 11px 12px; border: 1px solid #c9d4e2; border-radius: 10px; font-size: 15px; flex: 1 1 150px; background: #fff; }
-button { background: #1f5fa8; color: #fff; border: 0; padding: 11px 18px; border-radius: 10px; cursor: pointer; font-size: 15px; }
-button:hover { background: #184c86; }
+input, select { padding: 11px 12px; border: 1px solid #4a3566; border-radius: 10px; font-size: 15px; flex: 1 1 150px; background: #17171f; color: #f2ecfa; }
+button { background: #9b59d0; color: #fff; border: 0; padding: 11px 18px; border-radius: 10px; cursor: pointer; font-size: 15px; }
+button:hover { background: #7d3fb0; }
 #buscar { width: 100%; margin-bottom: 14px; }
-table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
-th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid #e6ebf2; }
-th { background: #eaf1f8; }
-.bajo { color: #c0392b; font-weight: 700; }
+table { width: 100%; border-collapse: collapse; background: #17171f; border-radius: 12px; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,.5); }
+th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid #2c2138; }
+th { background: #241733; color: #d9b8ff; }
+.bajo { color: #ff8a80; font-weight: 700; }
 .lista { list-style: none; padding: 0; }
-.lista li { background: #fff; border-radius: 10px; padding: 12px 14px; margin-bottom: 8px; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
-.error { color: #c0392b; min-height: 20px; }
-footer { text-align: center; color: #66788a; padding: 18px; font-size: 13px; }
+.lista li { background: #17171f; border: 1px solid #2c2138; border-radius: 10px; padding: 12px 14px; margin-bottom: 8px; box-shadow: 0 1px 3px rgba(0,0,0,.4); }
+.error { color: #ff8a80; min-height: 20px; }
+footer { text-align: center; color: #a58fc0; padding: 18px; font-size: 13px; }
 @media (max-width: 560px) { header h1 { font-size: 19px; } main { padding: 14px; } }
