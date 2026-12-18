@@ -1,5 +1,5 @@
 // Service Worker de Inventarios PWA: caché de la app para uso sin conexión.
-const CACHE = 'inventarios-pwa-v1';
+const CACHE = 'inventarios-telefonia-v2';
 const ARCHIVOS = [
   './',
   './index.html',
