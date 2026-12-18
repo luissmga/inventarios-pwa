@@ -1,14 +1,18 @@
-// Inventarios PWA — lógica de la aplicación (datos en localStorage).
-const CLAVE_PRODUCTOS = 'inventarios-productos';
-const CLAVE_MOVIMIENTOS = 'inventarios-movimientos';
+// Inventarios Telefonía PWA — lógica de la aplicación (datos en localStorage).
+const CLAVE_PRODUCTOS = 'inventarios-telefonia-productos';
+const CLAVE_MOVIMIENTOS = 'inventarios-telefonia-movimientos';
 const STOCK_BAJO = 5;
 
 const SEMILLA = [
-  { id: 1, nombre: 'Cuaderno profesional 100 hojas', categoria: 'Papelería', precio: 45, stock: 60 },
-  { id: 2, nombre: 'Bolígrafo tinta azul', categoria: 'Papelería', precio: 12, stock: 120 },
-  { id: 3, nombre: 'Mouse inalámbrico', categoria: 'Electrónica', precio: 249, stock: 18 },
-  { id: 4, nombre: 'Teclado USB', categoria: 'Electrónica', precio: 329, stock: 4 },
-  { id: 5, nombre: 'Botella de agua 600 ml', categoria: 'Bebidas', precio: 15, stock: 48 }
+  { id: 1, nombre: 'Motorola Moto G06 128 GB', categoria: 'Equipos', precio: 3499, stock: 12 },
+  { id: 2, nombre: 'Samsung Galaxy A07 128 GB', categoria: 'Equipos', precio: 3999, stock: 9 },
+  { id: 3, nombre: 'Xiaomi Redmi A7 Pro', categoria: 'Equipos', precio: 2999, stock: 4 },
+  { id: 4, nombre: 'Chip Movistar prepago', categoria: 'Líneas y recargas', precio: 50, stock: 80 },
+  { id: 5, nombre: 'Recarga Movistar $100', categoria: 'Líneas y recargas', precio: 100, stock: 60 },
+  { id: 6, nombre: 'Audífonos Bluetooth', categoria: 'Accesorios', precio: 349, stock: 25 },
+  { id: 7, nombre: 'Cargador rápido USB-C 25 W', categoria: 'Accesorios', precio: 249, stock: 30 },
+  { id: 8, nombre: 'Funda protectora universal', categoria: 'Accesorios', precio: 149, stock: 3 },
+  { id: 9, nombre: 'Mica de cristal templado', categoria: 'Accesorios', precio: 99, stock: 45 }
 ];
 
 function cargar(clave, inicial) {
